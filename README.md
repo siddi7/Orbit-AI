@@ -16,6 +16,6 @@ Automated EDA, robust modeling, and explainability for small-sample socio-econom
 
 ## Features
 - **Auto-ML**: Trains Linear, Ridge, Lasso, RandomForest, and XGBoost (if available).
-- **Robust CV**: Uses LeaveAudio-One-Out (LOO) for small datasets (n<=40).
+- **Robust CV**: Uses leave-one-out cross-validation (LOO) for small datasets (n<=40).
 - **Explainability**: SHAP plots and Feature Importance.
 - **Reporting**: Auto-generates `executive_report.md`.
